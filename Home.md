@@ -1,5 +1,8 @@
 Welcome to the ESPBAT wiki!
 
+Link to electronic project :
+https://oshwlab.com/damien.brouste/ESPbat
+
 3D view of the boards :
 ![](https://github.com/dbrouste/ESPBAT/blob/main/3D%20view.png)
 
