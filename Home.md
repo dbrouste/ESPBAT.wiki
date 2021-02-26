@@ -10,4 +10,5 @@ Schematics:
 ![](https://github.com/dbrouste/ESPBAT/blob/main/Schematic_ESPBat_2021-02-19.png)
 
 Custom enclosure (work in progress)
+![](https://github.com/dbrouste/ESPBAT/blob/main/ESPBAT%20v12.png)
 ![](https://github.com/dbrouste/ESPBAT/blob/main/ESPBAT_2021-Feb-26_01-44-.png)
