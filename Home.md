@@ -9,4 +9,5 @@ https://oshwlab.com/damien.brouste/teensybat
 Schematics:
 ![](https://github.com/dbrouste/ESPBAT/blob/main/Schematic_ESPBat_2021-02-19.png)
 
-
+Custom enclosure (work in progress)
+![](https://github.com/dbrouste/ESPBAT/blob/main/ESPBAT_2021-Feb-26_01-44-.png)
