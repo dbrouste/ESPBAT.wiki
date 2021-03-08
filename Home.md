@@ -2,12 +2,14 @@ Welcome to the ESPBAT wiki!
 
 DIY bat call recorder based on an ESP32
 
-Simulation results ([https://github.com/dbrouste/ESPBAT/tree/main/TinaTi%20Simulation])
-Amp 52dB 15kHz to 280kHz
-Noise S/N 97dB(30kHz), 82dB(100kHz), 75dB(250kHz)
-THD 0.003436%(50Hz)
+***
+Simulation results ([Link](https://github.com/dbrouste/ESPBAT/tree/main/TinaTi%20Simulation))
+* Amp 52dB 15kHz to 280kHz
+* Noise S/N 97dB(30kHz), 82dB(100kHz), 75dB(250kHz)
+* THD 0.003436%(50Hz)
+* DAC 16-bit, 500-kSPS
 
-DAC 16-bit, 500-kSPS
+***
 
 Link to electronic project :
 https://oshwlab.com/damien.brouste/teensybat
